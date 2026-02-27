@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+      :root {
+        --primary-orange: #FF6B35;
+        --primary-purple: #6A5ACD;
+        --dark-grey: #333333;
+        --light-grey: #F5F5F5;
+      }
+      body { background-color: var(--light-grey); color: var(--dark-grey); }
+      h1, h2, h3, h4, h5, h6, a { color: var(--primary-purple) !important; }
+      .btn, button, input[type="submit"], input[type="button"] { background-color: var(--primary-orange) !important; color: white !important; }
+    </style>
+  <title>NEON AGENCY - LANDING RECUPERATION</title>
+  <style>
+    body { font-family: Arial; background: #111; color: #00f2ff; text-align: center; padding: 100px; }
+    .error { font-size: 2rem; margin-bottom: 2rem; }
+    .cta { padding: 1rem 2rem; background: #00f2ff; color: #000; border-radius: 5px; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="error">ERREUR 404 : Dossier perdu dans le cyberespace.</div>
+  <div>Pas de panique - on va tout reconstruire.</div>
+  <a href="#rebuild" class="cta" onclick="alert('Télécharge l\'archive complète pour tout récupérer !')">
+    RÉCUPÉRER LA LANDING →
+  </a>
+  <script>console.log("Détournement de données en cours... 42%")</script>
+</body>
+</html>
